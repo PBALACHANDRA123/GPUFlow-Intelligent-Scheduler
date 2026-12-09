@@ -1,0 +1,14 @@
+{
+  "fifo": {
+    "makespan": 5919,
+    "mean_completion": 2994.295,
+    "completed": 200
+  },
+  "shortest": {
+    "makespan": 5945,
+    "mean_completion": 1827.215,
+    "completed": 200
+  },
+  "jobs": 200,
+  "data": "synthetic, all arrivals at zero; simulated time units"
+}
